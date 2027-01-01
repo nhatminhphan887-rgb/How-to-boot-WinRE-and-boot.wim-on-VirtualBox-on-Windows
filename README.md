@@ -391,5 +391,10 @@ exit
 * **Created:** 3:13 PM, 1/1/2027
 
 Proof: Please take a look at my attached file.
+![WinRE running on VirtualBox](assets/Proof_of_winre.png)
+![WinRE running on VirtualBox with File Explorer](assets/Proof_of_winre_2.png)
+![Windows 11 Setup running on VirtualBox](assets/Proof_of_bootwim.png)
+![Windows 11 Setup running on VirtualBox with File Explorer](assets/Proof_of_bootwim_2.png)
+![Both of WinRE and Windows 11 setup running on VirtualBox](assets/Proof_of_winre_and_bootwim.png)
 
 Hope you enjoy and succeed!
